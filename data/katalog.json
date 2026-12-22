@@ -11,10 +11,10 @@
   {
     "id": 2,
     "nama": "Kain Motif Kambang Kacang",
-    "kategori": "kain",
+    "kategori": "Pakaian",
     "harga": 175000,
     "gambar": "img/kambang-kacang.svg",
-    "deskripsi": "Motif bunga kacang yang melambangkan keakraban dan kerukunan."
+    "deskripsi": "Busana Motif bunga kacang yang melambangkan keakraban dan kerukunan."
   },
   {
     "id": 3,
@@ -43,17 +43,9 @@
   {
     "id": 6,
     "nama": "Kain Motif Ombak Sinapur Karang",
-    "kategori": "kain",
+    "kategori": "Pakaian",
     "harga": 200000,
     "gambar": "img/ombak-sinapur-karang.svg",
-    "deskripsi": "Kain sasirangan dengan motif ombak sinapur karang yang terinspirasi dari bentuk gelombang."
-  },
-  {
-    "id": 7,
-    "nama": "Baju Motif Favicon",
-    "kategori": "pakaian",
-    "harga": 350000,
-    "gambar": "img/favicon.svg",
-    "deskripsi": "Baju sasirangan dengan motif favicon yang menampilkan simbol khas dari budaya Banjar."
+    "deskripsi": "Busana sasirangan dengan motif ombak sinapur karang yang terinspirasi dari bentuk gelombang."
   }
 ]
